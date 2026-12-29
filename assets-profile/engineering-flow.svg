@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="142" viewBox="0 0 960 142" role="img" aria-labelledby="title">
+  <title id="title">Architecture, Multiplayer, Live Ops, and Performance</title>
+  <defs>
+    <linearGradient id="background">
+      <stop stop-color="#101827"/>
+      <stop offset="1" stop-color="#182d40"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#789bb3" stroke-opacity=".16"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="142" rx="16" fill="url(#background)"/>
+  <rect x="16" y="12" width="928" height="118" fill="url(#grid)"/>
+  <path d="M120 73H840" stroke="#416b79" stroke-width="2"/>
+  <path d="M120 73H840" stroke="#8af1db" stroke-width="2" stroke-dasharray="40 680" stroke-opacity=".6">
+    <animate attributeName="stroke-dashoffset" values="0;-720" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <g fill="#182d40" stroke="#8af1db" stroke-width="2">
+    <path d="M120 58l15 15-15 15-15-15Z"/>
+    <path d="M360 58l15 15-15 15-15-15Z"/>
+    <path d="M600 58l15 15-15 15-15-15Z"/>
+    <path d="M840 58l15 15-15 15-15-15Z"/>
+  </g>
+  <g fill="#e8f5ff" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle">
+    <text x="120" y="44">Architecture</text>
+    <text x="360" y="44">Multiplayer</text>
+    <text x="600" y="44">Live Ops</text>
+    <text x="840" y="44">Performance</text>
+  </g>
+  <g fill="#8af1db">
+    <circle cx="120" cy="73" r="3"/>
+    <circle cx="360" cy="73" r="3"/>
+    <circle cx="600" cy="73" r="3"/>
+    <circle cx="840" cy="73" r="3"/>
+    <circle r="4" opacity="0">
+      <animateMotion path="M120 73H840" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.08;.92;1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
