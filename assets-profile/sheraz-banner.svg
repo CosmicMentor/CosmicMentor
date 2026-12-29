@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="282" viewBox="0 0 960 282" role="img" aria-labelledby="title">
+  <title id="title">Sheraz Ali · Unity Technical Lead · Staff Software Engineer</title>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101827"/>
+      <stop offset="1" stop-color="#182d40"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#789bb3" stroke-opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="282" rx="20" fill="url(#background)"/>
+  <rect x="604" y="21" width="335" height="240" fill="url(#grid)"/>
+  <path d="M53 50h44" stroke="#69ead0" stroke-width="4" stroke-linecap="round"/>
+  <text x="50" y="130" fill="#f7fbff" font-family="Segoe UI,Arial,sans-serif" font-size="75" font-weight="700" letter-spacing="-3">Sheraz Ali</text>
+  <text x="54" y="173" fill="#8af1db" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="600">Unity Technical Lead</text>
+  <text x="54" y="205" fill="#cad8e8" font-family="Segoe UI,Arial,sans-serif" font-size="20">Staff Software Engineer</text>
+  <g stroke-width="1.5" stroke-linejoin="round">
+    <path d="M756 224 643 159 756 94 869 159Z" fill="#173746" stroke="#4b8490"/>
+    <path d="M756 187 643 122 756 57 869 122Z" fill="#205367" stroke="#62b7b9"/>
+    <path d="M756 152 643 87 756 22 869 87Z" fill="#286478" stroke="#8af1db"/>
+    <path d="m699 55 113 65m-56-33 56-32m-112 65 56-33m0-65v65l113 0m-113 0-113 0m113 0v65" fill="none" stroke="#8af1db" stroke-opacity=".4"/>
+    <path d="M756 87v137" fill="none" stroke="#8af1db" stroke-opacity=".65" stroke-dasharray="4 7"/>
+  </g>
+  <circle cx="756" cy="87" r="5" fill="#b3ffeb"/>
+  <circle cx="756" cy="224" r="4" fill="#69ead0"/>
+  <path d="M54 247h852" stroke="#85a8bb" stroke-opacity=".3"/>
+</svg>
